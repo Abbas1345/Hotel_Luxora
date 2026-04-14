@@ -1,0 +1,1754 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0px;
+}
+
+/*menu code*/
+
+.navbar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    background-color: rgb(73 67 67 / 50%);
+    justify-content: center;
+    align-items: center;
+
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.nav-link {
+    display: flex;
+    gap: 25px;
+    padding: 0px 40px 0px 40px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-size: medium;
+    color: wheat;
+}
+
+.dropdown-room-page {
+    position: absolute;
+    padding: 0px 80px 25px 0px;
+    visibility: hidden;
+    background-color: rgb(70 65 65 / 50%);
+    margin: 0px 0px 0px 0px;
+}
+
+.room-page {
+    position: relative;
+    padding: 30px 0px 0px 10px;
+}
+
+ul li:hover>ul{
+    visibility: visible;
+    display: block;
+    cursor: pointer;
+    transition-delay: 0.3s ease;
+}
+
+.book-now {
+    padding: 10px 40px 10px 40px;
+    color: white;
+    background-color: #cb465c;
+}
+
+/* nav property before and after */
+
+.nav-item {
+    position: relative;
+    padding: 15px 10px;
+    display: inline-block;
+}
+
+.nav-item::before,
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: wheat;
+  transition: width 0.4s ease;
+}
+
+.nav-item::before {
+  top: 0;
+}
+
+.nav-item::after {
+  bottom: 0;
+}
+
+.nav-item:hover::before,
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/*home section*/
+
+.home {
+    position: relative;
+    display: inline-block;
+}
+
+.home-img-1 {
+    width: 100%;
+    height: 772px;
+    filter: brightness(0.4);
+}
+
+.home-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.heading-home {
+    text-align: center;
+    color: white ;
+    font-size: 55px;
+    margin: 25px;
+}
+
+hr {
+    border: 2px solid red;
+    width: 120px;
+}
+
+.para-home {
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    font-style: oblique;
+}
+
+/*about section*/
+
+#about {
+    display: flex;
+    margin: 70px 0px 0px 64px;
+}
+
+.about-heading {
+    font-family: Great Vibes;
+    font-size: 50px;
+    margin: 0px 80px;
+}
+
+.para-margin {
+    margin: 40px 0px 0px 0px;
+}
+
+.text-color {
+    color: #ff0500;
+}
+
+.about-since {
+    margin: 0px 0px 0px 100px;
+    font-size: 25px;
+    font-weight: bolder;
+    color: #005a74;
+}
+
+.about-hr {
+        margin: 0px 0px 0px 100px;
+}
+
+.about-para-1 {
+    font-weight: bold;
+    font-size: 17px;
+    color: #766666e0;
+    margin: 30px 0px 0px 100px;
+    width: 580px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+video {
+    width: 450px;
+    height: 400px;
+    margin: 40px 0px 0px 200px;
+}
+
+/*room section*/
+
+.room-heading {
+    font-family: 'Great Vibes';
+    text-align: center;
+    font-weight: lighter;
+    font-size: 60px;
+}
+
+.room-margin {
+    margin: 100px 0px 0px 0px;
+}
+
+.room-color {
+    color: #ff0500;
+}
+
+.room-intro {
+    background: #5f8285;
+    width: 280px;
+    font-size: 23px;
+    font-family: math;
+    color: white;
+    text-align: center;
+    margin: 10px 620px 40px;
+}
+
+/*about rooms */
+
+.about-room {
+    display: flex;
+}
+
+.about-room div {
+    width: 100%;
+    margin: 0px 0px 0px 60px;
+    padding: 10px;
+    text-align: left; 
+}
+
+/*deluxe rooms */
+
+.dl-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.dl {
+    color: #ff0500;
+}
+
+.dl-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-dl {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.dl-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-1 {
+    font-size: 25px;
+}
+
+.per-night-1 {
+    font-size: 15px;
+}
+
+/*single rooms */
+
+.sl-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.sl {
+    color: #ff0500;
+}
+
+.sl-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-sl {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.sl-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-2 {
+    font-size: 25px;
+}
+
+.per-night-2 {
+    font-size: 15px;
+}
+
+/*double rooms */
+
+.double-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.db {
+    color: #ff0500;
+}
+
+.double-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-double {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.db-price {
+    padding: 0px  !important;
+    margin: 0px  !important;
+    text-align: center !important;
+    width: 200px  !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-3 {
+    font-size: 25px;
+}
+
+.per-night-3 {
+    font-size: 15px;
+}
+
+/* hidden */
+
+.hidden {
+    visibility: hidden;
+}
+
+/*gallery section*/
+
+.gallery-heading {
+    font-family: 'Great Vibes';
+    text-align: center;
+    font-weight: lighter;
+    font-size: 60px;
+}
+
+.gallery-margin {
+    margin: 100px 0px 0px 0px;
+}
+
+.gallery-color {
+    color: #ff0500;
+}
+
+.gallery-intro {
+    background: #5f8285;
+    width: 230px;
+    font-size: 23px;
+    font-family: math;
+    color: white;
+    text-align: center;
+    margin: 10px 620px 40px;
+}
+
+/*cards section*/
+
+.cards {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1.5fr;
+    grid-template-rows: 390px 251px 240px;
+    gap: 5px;
+    padding: 0px 130px 0px 130px;
+}
+
+.lr-card {
+    position: relative;
+    width: 400px;
+    height: 390px;
+    margin: 0px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.lr-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.lr-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.lr-card:hover .lr-hover{
+    opacity: 1;
+}
+
+.lr-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.lr-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.ch-card {
+    position: relative;
+    width: 400px;
+    height: 255px;
+    margin: 0px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 1;
+    grid-column: 2;
+}
+
+.ch-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.ch-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.ch-card:hover .ch-hover{
+    opacity: 1;
+}
+
+.ch-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.ch-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.wh-card {
+    position: relative;
+    width: 400px;
+    height: 645px;
+    margin: 0px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 1 / span 2;
+    grid-column: 3;
+}
+
+.wh-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wh-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.wh-card:hover .wh-hover{
+    opacity: 1;
+}
+
+.wh-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.wh-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.sp-card {
+    position: relative;
+    width: 400px;
+    height: 495px;
+    margin: 0px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 2 / span 2;
+    grid-column: 1;
+}
+
+.sp-img {
+    width: 400px;
+    height: 495px;
+}
+
+.sp-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.sp-card:hover .sp-hover{
+    opacity: 1;
+}
+
+.sp-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.sp-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.r-card {
+    position: relative;
+    width: 400px;
+    height: 385px;
+    margin: -135px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 2;
+    grid-column: 2;
+}
+
+.r-img {
+    display: block;
+    width: 400px;
+    height: 385px;
+    height: auto;
+}
+
+.r-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.r-card:hover .r-hover{
+    opacity: 1;
+}
+
+.r-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.r-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.hr-card {
+    position: relative;
+    width: 400px;
+    height: 240px;
+    margin: 0px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 3;
+    grid-column: 2;
+}
+
+.hr-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hr-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.hr-card:hover .hr-hover{
+    opacity: 1;
+}
+
+.hr-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.hr-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.ht-card {
+    position: relative;
+    width: 400px;
+    height: 240px;
+    margin: 0px 12px;
+    overflow: hidden;
+    cursor: pointer;
+    grid-row: 3;
+    grid-column: 3;
+}
+
+.ht-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.ht-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.ht-card:hover .ht-hover{
+    opacity: 1;
+}
+
+.ht-header {
+    background-color: #cb465c;
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Great Vibes'
+}
+
+.ht-content {
+    padding: 0 20px;
+    color: #686161;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/*staff section*/
+
+.staff-heading {
+    font-family: 'Great Vibes';
+    text-align: center;
+    font-weight: lighter;
+    font-size: 60px;
+}
+
+.staff-margin {
+    margin: 100px 0px 0px 0px;
+}
+
+.staff-color {
+    color: #ff0500;
+}
+
+.staff-intro {
+    background: #5f8285;
+    width: 235px;
+    font-size: 23px;
+    font-family: math;
+    color: white;
+    text-align: center;
+    margin: 10px 620px 40px;
+}
+
+/*staff cards*/
+
+.staff-cards {
+    display: flex;
+    justify-content: space-around;
+    margin: 70px 130px;
+}
+
+.name-ma {
+    background-color: #db3d57;
+    font-size: 20px;
+    width: 210px;
+    text-align: center;
+    letter-spacing: 2px;
+    color: white;
+    font-weight: bold;
+    margin: 15px 0px 0px 0px;
+}
+
+.post-m1 {
+    background: #5f8285;
+    width: 120px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: white;
+    text-align: center;
+}
+
+.name-re {
+    background-color: #db3d57;
+    font-size: 20px;
+    width: 210px;
+    text-align: center;
+    letter-spacing: 2px;
+    color: white;
+    font-weight: bold;
+    margin: 15px 0px 0px 0px;
+}
+
+.post-r1 {
+    background: #5f8285;
+    width: 175px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: white;
+    text-align: center;
+}
+
+.name-wa {
+    background-color: #db3d57;
+    font-size: 20px;
+    width: 245px;
+    text-align: center;
+    letter-spacing: 2px;
+    color: white;
+    font-weight: bold;
+    margin: 15px 0px 0px 0px;
+}
+
+.post-w1 {
+    background: #5f8285;
+    width: 120px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: white;
+    text-align: center;
+}
+
+.name-wa2 {
+    background-color: #db3d57;
+    font-size: 20px;
+    width: 210px;
+    text-align: center;
+    letter-spacing: 2px;
+    color: white;
+    font-weight: bold;
+    margin: 15px 0px 0px 0px;
+}
+
+.post-w2 {
+    background: #5f8285;
+    width: 120px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: white;
+    text-align: center;
+}
+
+/*footer section*/
+
+#footer {
+    position: relative;
+    
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 15%;
+    left: 20%;
+}
+
+.footer-img-1 {
+    width: 100%;
+    height: 430px;
+    filter: brightness(0.1);
+}
+
+/*footer section 1*/
+
+.footer-logo-img {
+    width: 250px;
+}
+
+/*footer section 2*/
+
+.footer-section2 {
+    margin: 0px 150px 0px 150px;
+}
+
+.usefull-link {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr1 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.footer-link {
+    display: grid;
+    margin: 60px 0px;
+    padding: 0px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-item {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px;
+    padding: 0px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+
+/*footer section 3*/
+
+.contact-us {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr2 {
+        border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.address-logo-img {
+    width: 20px;
+}
+
+.add {
+    display: flex;
+    margin: 60px 0px 20px;
+}
+
+address {
+    margin: 0px 0px 0px 30px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffffff;
+}
+
+.mail-logo-img {
+    width: 20px;
+}
+
+.mail {
+    display: flex;
+    margin: 0px 0px 20px;
+}
+
+.mail-ad {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-logo-img {
+    width: 20px;
+}
+
+.contact-1 {
+    display: flex;
+    margin: 0px 0px 20px;
+}
+
+.phone-no {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* design by */
+
+.design {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr3 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.designer-name {
+    margin: 20px 0px 0px 0px;
+}
+
+.name-git {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 0px;
+    letter-spacing: 1px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* hover of footer */
+
+.footer-item:hover{
+    color: #db3d57
+}
+
+.name-git:hover {
+    color: #db3d57
+}
+
+@media only screen and (max-width: 600px) {
+
+    /*menu*/
+
+    .navbar {
+        height: 40px !important;
+        /*width: 320px;*/
+    }
+
+    .logo {
+        margin-top: 5px;
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .nav-link {
+        display: flex;
+        gap: 0px !important;
+        padding: 0px !important;
+    }
+
+    .nav-item {
+        position: relative;
+        padding: 0px 5px !important;
+        display: inline-block;
+    }
+
+    a {
+        text-decoration: none;
+        font-size: 9px !important;
+        color: wheat;
+    }
+
+    .book-now {
+        text-align: center;
+        padding: 2px 2px 2px 2px !important;
+        color: white;
+        margin-top: 1px !important;
+        font-size: 10px !important;
+        background-color: #cb465c;
+    }
+
+    /*home section*/
+
+    .home-text {
+        position: absolute;
+        top: 25%;
+        left: 5%;
+        right: 5%;
+        transform: translate(0%, 0%);
+    }
+
+    .home-img-1 {
+        width: 100%;
+        height: 390px;
+        filter: brightness(0.4);
+    }
+
+    .heading-home {
+        text-align: center;
+        color: white;
+        font-size: 20px;
+    }
+
+    hr {
+        border: 1px solid red;
+        width: 60px;
+    }
+
+    .para-home {
+        color: white;
+        font-size: 15px;
+        text-align: center;
+        font-style: oblique;
+    }
+
+    /*about section*/
+
+    #about {
+        display: block;
+        margin: 0px 0px 0px 0px;
+    }
+
+    .about-heading {
+        font-family: Great Vibes;
+        font-size: 20px;
+        margin: 0px 45px;
+    }
+
+    .para-margin {
+        margin: 35px 0px 0px 0px;
+    }
+
+    .about-since {
+        margin: 0px 80px;
+        font-size: 9px;
+        font-weight: bolder;
+        color: #005a74;
+    }
+
+    .about-hr {
+        margin: 0px 0px 0px 120px;
+    }
+
+    hr {
+        border: 1px solid red;
+        width: 50px;
+    }
+
+    .about-para-1 {
+        font-weight: bold;
+        font-size: 10px;
+        text-align: center;
+        color: #766666e0;
+        margin: 10px 0px 0px 20px;
+        width: 280px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    video {
+        width: 300px;
+        height: 230px;
+        margin: 0px 10px;
+    }
+
+    /*room section*/
+
+    .room-heading {
+        font-family: 'Great Vibes';
+        text-align: center;
+        font-weight: lighter;
+        font-size: 40px;
+    }
+
+    .room-margin {
+        margin: 45px 0px 0px 0px;
+    }
+
+    .room-intro {
+        background: #5f8285;
+        width: 170px;
+        font-size: 15px;
+        font-family: math;
+        color: white;
+        text-align: center;
+        margin: 10px 75px 10px;
+    }
+
+    .about-room {
+        display: block;
+    }
+
+    .about-room div {
+        width: 300px;
+        padding: 10px;
+        margin: 0px;
+        text-align: left;
+    }
+
+    .dl-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .dl-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+    }
+
+    .dl-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-dl {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .dl-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-1 {
+        font-size: 15px;
+    }
+
+    .per-night-1 {
+        font-size: 10px;
+    }
+
+    .sl-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .sl-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+    }
+
+    .sl-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-sl {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .sl-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-2 {
+        font-size: 15px;
+    }
+
+    .per-night-2 {
+        font-size: 10px;
+    }
+
+    .double-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .double-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+    }
+
+    .dl-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-double {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .db-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-3 {
+        font-size: 15px;
+    }
+
+    .per-night-3 {
+        font-size: 10px;
+    }
+
+    /* hidden */
+
+    .hidden {
+        visibility: visible;
+        margin: 10px 0px 0px;
+    }
+
+    .view-all {
+        font-size: 15px !important;
+        color: black;
+        text-decoration: underline;
+        font-weight: 600;
+        margin: 0px 109px;
+    }
+
+    .view-all:hover {
+        color: #ff0500;
+    }
+
+    /* gallery section */
+
+    .gallery-heading {
+        font-family: 'Great Vibes';
+        text-align: center;
+        font-weight: lighter;
+        font-size: 30px;
+    }
+
+    .gallery-margin {
+        margin: 40px 0px 0px 0px;
+    }
+
+    .gallery-intro {
+        background: #5f8285;
+        width: 220px;
+        font-size: 17px;
+        font-family: math;
+        color: white;
+        text-align: center;
+        margin: 10px 50px 30px;
+    }
+
+    .cards {
+        display: block;
+        padding: 0px;
+    }
+
+    .lr-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .lr-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .lr-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    .ch-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .ch-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .ch-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    .wh-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .wh-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .wh-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    .sp-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .sp-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .sp-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    .r-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .r-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .r-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hr-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .hr-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .hr-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    .ht-card {
+        position: relative;
+        width: 300px;
+        height: 315px;
+        margin: 0px 10px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .ht-img {
+        display: block;
+        width: 300px;
+        height: 300px;
+    }
+
+    .ht-hover {
+        width: 300px;
+        height: 300px;
+    }
+
+    /* staff section */
+
+    .staff-heading {
+        font-family: 'Great Vibes';
+        text-align: center;
+        font-weight: lighter;
+        font-size: 30px;
+    }
+
+    .staff-margin {
+        margin: 30px 0px 0px 0px;
+    }
+
+    .staff-intro {
+        background: #5f8285;
+        width: 165px;
+        font-size: 16px;
+        font-family: math;
+        color: white;
+        text-align: center;
+        margin: 5px 78px;
+    }
+
+    .staff-cards {
+        display: block;
+        margin: 0px;
+    }
+
+    .manager {
+        width: 270px;
+        margin: 25px;
+    }
+
+    .receptionist {
+        width: 270px;
+        margin: 25px;
+    }
+
+    .waitress {
+        width: 270px;
+        margin: 25px;
+    }
+
+    .waitress2 {
+        width: 270px;
+        margin: 25px;
+    }
+
+    /* footer */
+
+    .footer-img-1 {
+        /*width: 320px;*/
+        height: 771px;
+        filter: brightness(0.1);
+    }
+
+    .footer {
+        display: block;
+        position: absolute;
+        top: 0%;
+        left: 25%;
+    }
+
+    .footer-logo {
+        width: 160px;
+    }
+
+    .footer-logo-img {
+        width: 170px;
+    }
+
+    .footer-section2 {
+        margin: 0px 0px 0px 0px;
+        text-align: center;
+        width: 160px;
+    }
+
+    .footer-hr1 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 45px;
+    }
+
+    .footer-item {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px;
+        padding: 0px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        }
+
+    .footer-link {
+        display: grid;
+        margin: 30px 0px;
+        padding: 0px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-section3 {
+        margin: 0px 0px 0px 0px;
+        text-align: center;
+        width: 160px;
+    }
+
+    .contact-us {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: bold;
+        width: 140px;
+        margin: 0px 0px 0px 15px;
+    } 
+
+    .footer-hr2 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 45px;
+    }
+
+    .add {
+        display: flex;
+        margin: 10px 0px 10px;
+        width: 210px;
+    }
+
+    .address-logo-img {
+        width: 15px;
+    }
+
+    address {
+        margin: 0px 0px 0px 10px;
+        font-size: 15px !important;
+        letter-spacing: 2px;
+        word-spacing: 1px;
+        color: #ffffff;
+    }
+
+    .mail {
+        display: flex;
+        margin: 0px 0px 10px;
+    }
+
+    .mail-logo-img {
+        width: 15px;
+    }
+
+    .mail-ad {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 10px;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        font-weight: 600;
+    }
+
+    .contact-logo-img {
+        width: 15px;
+    }
+
+    .phone-no {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 10px;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        font-weight: 600;
+    }
+
+    .design {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: bold;
+        width: 135px; 
+        margin: 0px 20px;
+    }
+
+    .footer-hr3 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 50px;
+    }
+
+    .designer-name {
+        margin: 15px 30px 0px;
+        width: 120px;
+    }
+
+    .name-git {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 0px;
+        letter-spacing: 1px;
+        font-size: 17px !important;
+        font-weight: 500;
+    }
+}

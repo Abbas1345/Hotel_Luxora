@@ -1,0 +1,708 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0px;
+}
+
+/*menu code*/
+
+.navbar {
+    display: flex;
+    width: 100%;
+    height: 80px;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.nav-link {
+    display: flex;
+    gap: 25px;
+    padding: 0px 40px 0px 40px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-size: medium;
+    color: black;
+}
+
+.dropdown-room-page {
+    position: absolute;
+    padding: 0px 80px 25px 0px;
+    visibility: hidden;
+    margin: 0px 0px 0px 0px;
+}
+
+.room-page {
+    position: relative;
+    padding: 30px 0px 0px 10px;
+}
+
+ul li:hover>ul {
+    visibility: visible;
+    display: block;
+    cursor: pointer;
+    transition-delay: 0.3s ease;
+}
+
+.nav-item:hover {
+    color: #ff0500;
+}
+
+/* nav property before and after */
+
+.nav-item {
+    position: relative;
+    padding: 15px 10px;
+    display: inline-block;
+    font-weight: 800;
+}
+
+.nav-item::before,
+.nav-item::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    color: #ff0500;
+    background-color: #ff0500;
+    transition: width 0.4s ease;
+}
+
+.nav-item::before {
+    top: 0;
+}
+
+.nav-item::after {
+    bottom: 0;
+}
+
+.nav-item:hover::before,
+.nav-item:hover::after {
+    width: 100%;
+}
+
+/* about booking form */
+
+.intro-book {
+    text-align: center;
+    margin: 40px 0px 0px 0px;
+    color: #4a5c57;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    font-weight: 900;
+}
+
+.bf-text {
+    text-align: center;
+    font-size: 85px;
+    font-family: 'Great Vibes';
+    margin: 40px 0px 20px 0px
+}
+
+.color-change {
+    color: #ff0500;
+}
+
+.para-book {
+    text-align: center;
+    margin: 0px 0px 0px 390px;
+    width: 750px;
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.date-book {
+    justify-content: center;
+    display: flex;
+    margin: 60px 0px 0px 0px;
+    gap: 40px;
+}
+
+.check-in {
+    color: #ff0500;
+    font-weight: bold;
+    margin: 10px;
+    font-size: 20px;
+    font-family: 'Great Vibes';
+}
+
+#check-in {
+    width: 200px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+.check-out {
+    color: #ff0500;
+    font-weight: bold;
+    margin: 10px;
+    font-size: 20px;
+    font-family: 'Great Vibes';
+}
+
+#check-out {
+    width: 220px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+#room-choice {
+    width: 200px;
+    height: 30px;
+    padding: 0px 0px 0px 10px;
+}
+
+/* Style for when the placeholder (empty value) is active */
+select:invalid {
+    color: gray;
+}
+
+/* Style for when a real option is selected */
+select:valid {
+    color: black;
+}
+
+.about-book {
+    justify-content: center;
+    display: flex;
+    margin: 60px 0px 0px 0px;
+    gap: 40px;
+}
+
+#your-name {
+    width: 250px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+#your-email {
+    width: 250px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+#mobile-number {
+    width: 250px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+.room-book {
+    justify-content: center;
+    display: flex;
+    margin: 60px 0px 0px 0px;
+    gap: 40px;
+}
+
+#number-of-rooms {
+    width: 250px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+#adults {
+    width: 250px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+#kids {
+    width: 250px;
+    height: 25px;
+    padding: 0px 0px 0px 10px;
+}
+
+.book-now {
+    padding: 10px 40px 10px 40px;
+    color: white;
+    background-color: #cb465c;
+    margin: 70px 0px 80px 675px;
+}
+
+/*footer section*/
+
+#footer {
+    position: relative;
+
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 15%;
+    left: 20%;
+}
+
+.footer-img-1 {
+    width: 100%;
+    height: 430px;
+    filter: brightness(0.1);
+}
+
+/*footer section 1*/
+
+.footer-logo-img {
+    width: 250px;
+}
+
+/*footer section 2*/
+
+.footer-section2 {
+    margin: 0px 150px 0px 150px;
+}
+
+.usefull-link {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr1 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.footer-link {
+    display: grid;
+    margin: 60px 0px;
+    padding: 0px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-item {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px;
+    padding: 0px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+
+/*footer section 3*/
+
+.contact-us {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr2 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.address-logo-img {
+    width: 20px;
+}
+
+.add {
+    display: flex;
+    margin: 60px 0px 20px;
+}
+
+address {
+    margin: 0px 0px 0px 30px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffffff;
+}
+
+.mail-logo-img {
+    width: 20px;
+}
+
+.mail {
+    display: flex;
+    margin: 0px 0px 20px;
+}
+
+.mail-ad {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-logo-img {
+    width: 20px;
+}
+
+.contact-1 {
+    display: flex;
+    margin: 0px 0px 20px;
+}
+
+.phone-no {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* design by */
+
+.design {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr3 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.designer-name {
+    margin: 20px 0px 0px 0px;
+}
+
+.name-git {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 0px;
+    letter-spacing: 1px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* hover of footer */
+
+.footer-item:hover {
+    color: #db3d57
+}
+
+.name-git:hover {
+    color: #db3d57
+}
+
+@media only screen and (max-width: 600px) {
+
+    /*menu*/
+
+    .navbar {
+        height: 40px !important;
+        /*width: 320px;*/
+    }
+
+    .logo {
+        margin-top: 5px;
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .nav-link {
+        display: flex;
+        gap: 0px !important;
+        padding: 0px !important;
+    }
+
+    .nav-item {
+        position: relative;
+        padding: 0px 5px !important;
+        display: inline-block;
+    }
+
+    a {
+        text-decoration: none;
+        font-size: 9px !important;
+        color: black;
+    }
+
+    /* menu hr */
+
+    .hr-line {
+        margin: 0px;
+    }
+
+    /* body content */
+
+    .intro-book {
+        text-align: center;
+        margin: 10px 0px 0px 0px;
+        color: #4a5c57;
+        word-spacing: 2px;
+        font-size: 15px;
+        letter-spacing: 1px;
+        font-weight: 900;
+    }
+
+    .bf-text {
+        text-align: center;
+        font-size: 50px;
+        font-family: 'Great Vibes';
+        margin: 25px 0px 20px 0px;
+    }
+
+    .para-book {
+        text-align: center;
+        margin: 0px 10px 0px;
+        width: 300px;
+        font-weight: bold;
+        font-size: 15px;
+        color: #766666e0;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .date-book {
+        display: block;
+        margin: 50px 0px 5px;
+        gap: 0px;
+    }
+
+    #check-out {
+        width: 200px !important;
+    }
+
+    .booking-date-1 {
+        margin: 20px 0px;
+    }
+
+    .choice {
+        text-align: center;
+    }
+
+    #room-choice {
+        width: 220px;
+        height: 30px;
+        padding: 0px 0px 0px 10px;
+        margin: 5px 50px 0px;
+    }
+
+    .about-book {
+        display: block;
+        margin: 25px 0px 0px;
+        text-align: center;
+        gap: 0px;
+    }
+
+    #your-name {
+        width: 240px;
+        height: 25px;
+        padding: 0px 0px 0px 10px;
+    }
+
+    #your-email {
+        width: 240px;
+        height: 25px;
+        padding: 0px 0px 0px 10px;
+        margin: 25px 0px;
+    }
+
+    #mobile-number {
+        width: 240px;
+        height: 25px;
+        padding: 0px 0px 0px 10px;
+    }
+
+    .room-book {
+        display: block;
+        margin: 25px 0px 0px;
+        text-align: center;
+        gap: 0px;
+    }
+
+    #number-of-rooms {
+        width: 240px;
+        height: 25px;
+        padding: 0px 0px 0px 10px;
+    }
+
+    #adults {
+        width: 240px;
+        height: 25px;
+        padding: 0px 0px 0px 10px;
+        margin: 25px 0px;
+    }
+
+    #kids {
+        width: 240px;
+        height: 25px;
+        padding: 0px 0px 0px 10px;
+    }
+
+    .book-now {
+        padding: 10px 40px 10px 40px;
+        color: white;
+        background-color: #cb465c;
+        margin: 50px 80px;
+    }
+
+    /* footer */
+
+    .footer-img-1 {
+        /*width: 320px;*/
+        width: 100%;
+        height: 771px;
+        filter: brightness(0.1);
+    }
+
+    .footer {
+        display: block;
+        position: absolute;
+        top: 0%;
+        left: 25%;
+    }
+
+    .footer-logo {
+        width: 160px;
+    }
+
+    .footer-logo-img {
+        width: 170px;
+    }
+
+    .footer-section2 {
+        margin: 0px 0px 0px 0px;
+        text-align: center;
+        width: 160px;
+    }
+
+    .footer-hr1 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 45px;
+    }
+
+    .footer-item {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px;
+        padding: 0px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+    }
+
+    .footer-link {
+        display: grid;
+        margin: 30px 0px;
+        padding: 0px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-section3 {
+        margin: 0px 0px 0px 0px;
+        text-align: center;
+        width: 160px;
+    }
+
+    .contact-us {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: bold;
+        width: 140px;
+        margin: 0px 0px 0px 15px;
+    }
+
+    .footer-hr2 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 45px;
+    }
+
+    .add {
+        display: flex;
+        margin: 10px 0px 10px;
+        width: 210px;
+    }
+
+    .address-logo-img {
+        width: 15px;
+    }
+
+    address {
+        margin: 0px 0px 0px 10px;
+        font-size: 15px !important;
+        letter-spacing: 2px;
+        word-spacing: 1px;
+        color: #ffffff;
+    }
+
+    .mail {
+        display: flex;
+        margin: 0px 0px 10px;
+    }
+
+    .mail-logo-img {
+        width: 15px;
+    }
+
+    .mail-ad {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 10px;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        font-weight: 600;
+    }
+
+    .contact-logo-img {
+        width: 15px;
+    }
+
+    .phone-no {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 10px;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        font-weight: 600;
+    }
+
+    .design {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: bold;
+        width: 135px;
+        margin: 0px 20px;
+    }
+
+    .footer-hr3 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 50px;
+    }
+
+    .designer-name {
+        margin: 15px 30px 0px;
+        width: 120px;
+    }
+
+    .name-git {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 0px;
+        letter-spacing: 1px;
+        font-size: 17px !important;
+        font-weight: 500;
+    }
+}

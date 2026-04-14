@@ -1,0 +1,1190 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0px;
+}
+
+/*menu code*/
+
+.navbar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    background-color: rgb(18 18 18 / 50%);
+    justify-content: center;
+    align-items: center;
+
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.nav-link {
+    display: flex;
+    gap: 25px;
+    padding: 0px 40px 0px 40px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-size: medium;
+    color: wheat;
+}
+
+.book-now {
+    padding: 10px 40px 10px 40px;
+    color: white;
+    background-color: #cb465c;
+}
+
+/* nav property before and after */
+
+.nav-item {
+    position: relative;
+    padding: 15px 10px;
+    display: inline-block;
+}
+
+.nav-item::before,
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: wheat;
+  transition: width 0.4s ease;
+}
+
+.nav-item::before {
+  top: 0;
+}
+
+.nav-item::after {
+  bottom: 0;
+}
+
+.nav-item:hover::before,
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/*room header section*/
+
+.room-slide {
+    position: relative;
+    display: inline-block;
+}
+
+.slide-img-1 {
+    width: 100%;
+    height: 450px;
+    filter: brightness(0.1);
+}
+
+.heading-content {
+    position: absolute;
+    display: flex;
+    top: 25%;
+    left: 15%;
+}
+
+.home-link {
+    background: #5f8285;
+    width: 145px;
+    height: 20px;
+    font-size: 15px;
+    color: white;
+    text-align: center;
+    font-weight: 500;
+    margin: 15px 0px 0px 0px;
+}
+
+.home-link-back {
+    margin: 0px 5px 0px 0px;
+    color: white;
+}
+
+/*room home link hover section*/
+
+.home-link-back:hover {
+    color: #ff0500;
+}
+
+.sp1 {
+    margin: 0px 5px 0px 0px;
+    font-weight: bolder;
+}
+
+.sp2 {
+    margin: 0px 5px 0px 0px;
+}
+
+
+.room-heading {
+    font-family: 'Great Vibes';
+    text-align: center;
+    font-weight: lighter;
+    font-size: 60px;
+    color: white;
+}
+
+.room-margin {
+    margin: 0px 0px 0px 645px;
+}
+
+.room-color {
+    color: #ff0500;
+}
+
+/*rooms cards */
+
+.about-room {
+    display: flex;
+}
+
+.about-room div {
+    width: 100%;
+    margin: 100px 0px 0px 60px;
+    padding: 10px;
+    text-align: left; 
+}
+
+/*deluxe rooms */
+
+.dl-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.dl {
+    color: #ff0500;
+}
+
+.dl-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-dl {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.dl-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-1 {
+    font-size: 25px;
+}
+
+.per-night-1 {
+    font-size: 15px;
+}
+
+/*single rooms */
+
+.sl-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.sl {
+    color: #ff0500;
+}
+
+.sl-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-sl {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.sl-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-2 {
+    font-size: 25px;
+}
+
+.per-night-2 {
+    font-size: 15px;
+}
+
+/*double rooms */
+
+.double-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.db {
+    color: #ff0500;
+}
+
+.double-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-double {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.db-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-3 {
+    font-size: 25px;
+}
+
+.per-night-3 {
+    font-size: 15px;
+}
+
+/*rooms cards */
+
+.about-room-1 {
+    display: flex;
+}
+
+.about-room-1 div {
+    width: 100%;
+    margin: 100px 0px 80px 60px;
+    padding: 10px;
+    text-align: left; 
+}
+
+/*skyline view rooms */
+
+.sk-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.sk {
+    color: #ff0500;
+}
+
+.sk-img {
+    height: 330px;
+    width: 375px;
+}
+
+.sk-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-sk {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.sk-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-4 {
+    font-size: 25px;
+}
+
+.per-night-4 {
+    font-size: 15px;
+}
+
+/*terrace rooms */
+
+.te-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.te {
+    color: #ff0500;
+}
+
+.te-img {
+    height: 330px;
+    width: 375px;
+}
+
+.te-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-te {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.te-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-5 {
+    font-size: 25px;
+}
+
+.per-night-5 {
+    font-size: 15px;
+}
+
+/*poolside rooms */
+
+.ps-name {
+    font-size: 27px;
+    margin: 30px 0px 15px 0px;
+}
+
+.ps {
+    color: #ff0500;
+}
+
+.ps-img {
+    height: 330px;
+    width: 375px;
+}
+
+.ps-hr {
+    margin: 0px 0px 15px 0px;
+    border: 2px solid #968181;
+    width: 100px;
+}
+
+.about-ps {
+    font-weight: bold;
+    font-size: 15px;
+    color: #766666e0;
+    margin: 0px 0px 15px 0px;
+    width: 370px;
+    word-spacing: 5px;
+    line-height: 1.5;
+}
+
+.ps-price {
+    padding: 0px !important;
+    margin: 0px !important;
+    text-align: center !important;
+    width: 200px !important;
+    height: 30px !important;
+    border: 3px solid black;
+    color: white;
+    background-color: #cb465c;
+}
+
+.price-night-6 {
+    font-size: 25px;
+}
+
+.per-night-6 {
+    font-size: 15px;
+}
+
+/*footer section*/
+
+#footer {
+    position: relative;
+    
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 15%;
+    left: 20%;
+}
+
+.footer-img-1 {
+    width: 100%;
+    height: 430px;
+    filter: brightness(0.1);
+}
+
+/*footer section 1*/
+
+.footer-logo-img {
+    width: 250px;
+}
+
+/*footer section 2*/
+
+.footer-section2 {
+    margin: 0px 150px 0px 150px;
+}
+
+.usefull-link {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr1 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.footer-link {
+    display: grid;
+    margin: 60px 0px;
+    padding: 0px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-item {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px;
+    padding: 0px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+
+/*footer section 3*/
+
+.contact-us {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr2 {
+        border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.address-logo-img {
+    width: 20px;
+}
+
+.add {
+    display: flex;
+    margin: 60px 0px 20px;
+}
+
+address {
+    margin: 0px 0px 0px 30px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffffff;
+}
+
+.mail-logo-img {
+    width: 20px;
+}
+
+.mail {
+    display: flex;
+    margin: 0px 0px 20px;
+}
+
+.mail-ad {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-logo-img {
+    width: 20px;
+}
+
+.contact-1 {
+    display: flex;
+    margin: 0px 0px 20px;
+}
+
+.phone-no {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* design by */
+
+.design {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-hr3 {
+    border: 2px solid #8b7d7d;
+    width: 70px;
+    margin: 10px 0px;
+}
+
+.designer-name {
+    margin: 20px 0px 0px 0px;
+}
+
+.name-git {
+    color: rgb(255, 255, 255);
+    margin: 0px 0px 0px 0px;
+    letter-spacing: 1px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* hover of footer */
+
+.footer-item:hover{
+    color: #db3d57
+}
+
+.name-git:hover {
+    color: #db3d57
+}
+
+@media only screen and (max-width: 600px) {
+
+    /*menu*/
+
+    .navbar {
+        height: 40px !important;
+        /*width: 320px;*/
+    }
+
+    .logo {
+        margin-top: 5px;
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .nav-link {
+        display: flex;
+        gap: 0px !important;
+        padding: 0px !important;
+    }
+
+    .nav-item {
+        position: relative;
+        padding: 0px 5px !important;
+        display: inline-block;
+    }
+
+    a {
+        text-decoration: none;
+        font-size: 9px !important;
+        color: wheat;
+    }
+
+    .book-now {
+        text-align: center;
+        padding: 2px 2px 2px 2px !important;
+        color: white;
+        margin-top: 1px !important;
+        font-size: 10px !important;
+        background-color: #cb465c;
+    }
+
+    /*heading section*/
+
+    .heading-content {
+        position: absolute;
+        display: block;
+        top: 10%;
+        left: 0%;
+    }
+
+   .home-link-back {
+        margin: 0px 5px 0px 0px;
+        color: white;
+        font-size: 15px !important;
+    }
+
+    .home-link {
+        background: #5f8285;
+        width: 145px;
+        height: 20px;
+        font-size: 15px;
+        color: white;
+        text-align: center;
+        font-weight: 500;
+        margin: 15px 0px 0px 35px !important;
+    }
+
+    .room-heading {
+        font-family: 'Great Vibes';
+        text-align: center;
+        font-weight: lighter;
+        font-size: 40px;
+        color: white;
+    }
+
+    .room-margin {
+        margin: 75px 33px 0px;
+    }
+
+    /*room cards section*/
+
+    .about-room {
+        display: block;
+    }
+
+    .deluxe-room {
+        width: 300px !important;
+        margin: 50px 0px 0px 0px !important;
+        padding: 10px !important;
+        text-align: left;
+    }
+
+    .dl-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .dl-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+        width: 150px;
+    }
+
+    .dl-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-dl {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .dl-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-1 {
+        font-size: 15px;
+    }
+
+    .per-night-1 {
+        font-size: 10px;
+    }
+
+    .single-room {
+        width: 300px !important;
+        margin: 50px 0px 0px 0px !important;
+        padding: 10px !important;
+        text-align: left;
+    }
+
+    .sl-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .sl-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+        width: 140px;
+    }
+
+    .sl-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-sl {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .sl-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-2 {
+        font-size: 15px;
+    }
+
+    .per-night-2 {
+        font-size: 10px;
+    }
+
+    .double-room {
+        width: 300px !important;
+        margin: 50px 0px 0px 0px !important;
+        padding: 10px !important;
+        text-align: left;
+    }
+
+    .double-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .double-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+        width: 150px;
+    }
+
+    .dl-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-double {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .db-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-3 {
+        font-size: 15px;
+    }
+
+    .per-night-3 {
+        font-size: 10px;
+    }
+
+    .about-room-1 {
+        display: block;
+    }
+
+    .skyline-room {
+        width: 300px !important;
+        margin: 50px 0px 0px 0px !important;
+        padding: 10px !important;
+        text-align: left;
+    }
+
+    .sk-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .sk-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+        width: 210px;
+    }
+
+    .sk-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-sk {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .sk-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-4 {
+        font-size: 15px;
+    }
+
+    .per-night-4 {
+        font-size: 10px;
+    }
+
+    .terrace-room {
+        width: 300px !important;
+        margin: 50px 0px 0px 0px !important;
+        padding: 10px !important;
+        text-align: left;
+    }
+
+    .te-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .te-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+        width: 160px;
+    }
+
+    .te-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-te {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .te-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-5 {
+        font-size: 15px;
+    }
+
+    .per-night-5 {
+        font-size: 10px;
+    }
+
+    .poolside-room {
+        width: 300px !important;
+        margin: 50px 0px 0px 0px !important;
+        padding: 10px !important;
+        text-align: left;
+    }
+
+    .ps-img {
+        width: 300px;
+        height: 250px;
+    }
+
+    .ps-name {
+        font-size: 20px;
+        margin: 15px 0px 15px 0px;
+        width: 165px;
+    }
+
+    .ps-hr {
+        margin: 0px 0px 15px 0px;
+        border: 2px solid #968181;
+        width: 75px;
+    }
+
+    .about-ps {
+        font-weight: bold;
+        font-size: 14px;
+        color: #766666e0;
+        margin: 0px 0px 15px 0px;
+        width: 300px;
+        word-spacing: 5px;
+        line-height: 1.5;
+    }
+
+    .ps-price {
+        padding: 0px !important;
+        margin: 0px !important;
+        text-align: center !important;
+        width: 120px !important;
+        height: 25px !important;
+        border: 3px solid black;
+        color: white;
+        background-color: #cb465c;
+    }
+
+    .price-night-6 {
+        font-size: 15px;
+    }
+
+    .per-night-6 {
+        font-size: 10px;
+    }
+
+    /* footer */
+
+    .footer-img-1 {
+        /*width: 320px;*/
+        width: 100%;
+        height: 771px;
+        filter: brightness(0.1);
+    }
+
+    .footer {
+        display: block;
+        position: absolute;
+        top: 0%;
+        left: 25%;
+    }
+
+    .footer-logo {
+        width: 160px;
+    }
+
+    .footer-logo-img {
+        width: 170px;
+    }
+
+    .footer-section2 {
+        margin: 0px 0px 0px 0px;
+        text-align: center;
+        width: 160px;
+    }
+
+    .footer-hr1 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 45px;
+    }
+
+    .footer-item {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px;
+        padding: 0px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        }
+
+    .footer-link {
+        display: grid;
+        margin: 30px 0px;
+        padding: 0px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-section3 {
+        margin: 0px 0px 0px 0px;
+        text-align: center;
+        width: 160px;
+    }
+
+    .contact-us {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: bold;
+        width: 140px;
+        margin: 0px 0px 0px 15px;
+    } 
+
+    .footer-hr2 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 45px;
+    }
+
+    .add {
+        display: flex;
+        margin: 10px 0px 10px;
+        width: 210px;
+    }
+
+    .address-logo-img {
+        width: 15px;
+    }
+
+    address {
+        margin: 0px 0px 0px 10px;
+        font-size: 15px !important;
+        letter-spacing: 2px;
+        word-spacing: 1px;
+        color: #ffffff;
+    }
+
+    .mail {
+        display: flex;
+        margin: 0px 0px 10px;
+    }
+
+    .mail-logo-img {
+        width: 15px;
+    }
+
+    .mail-ad {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 10px;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        font-weight: 600;
+    }
+
+    .contact-logo-img {
+        width: 15px;
+    }
+
+    .phone-no {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 10px;
+        letter-spacing: 1px;
+        font-size: 15px !important;
+        font-weight: 600;
+    }
+
+    .design {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: bold;
+        width: 135px; 
+        margin: 0px 20px;
+    }
+
+    .footer-hr3 {
+        border: 2px solid #8b7d7d;
+        width: 70px;
+        margin: 10px 50px;
+    }
+
+    .designer-name {
+        margin: 15px 30px 0px;
+        width: 120px;
+    }
+
+    .name-git {
+        color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 0px;
+        letter-spacing: 1px;
+        font-size: 17px !important;
+        font-weight: 500;
+    }
+}
